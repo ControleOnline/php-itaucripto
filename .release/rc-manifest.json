@@ -1,0 +1,21 @@
+{
+  "version": "1.0.7",
+  "rc": 1,
+  "branch": "rc/1.0.7-rc.1",
+  "baseMaster": "7b5709b218af9b076b9a93f7c65bedfd1ef7f850",
+  "baseTag": "v1.0.6",
+  "tasks": [
+    1
+  ],
+  "taskRepository": "ControleOnline/php-itaucripto",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/php-itaucripto": "f76252c7808e8f4102ff12f5f6d287bf1c024cbe"
+  },
+  "sources": {
+    "task-1": "aeac2ac66e40b9334ca12d861f314f7f6f2735c1"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
